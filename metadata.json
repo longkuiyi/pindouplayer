@@ -1,0 +1,5 @@
+{
+  "name": "像素拼豆规划器 (Pixel Bead Planner)",
+  "description": "一个功能齐全的像素拼豆设计工具，支持官方颜色编号查询、色系联动、多种套装规格选择以及AI图案辅助生成。",
+  "requestFramePermissions": []
+}
